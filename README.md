@@ -31,3 +31,4 @@ Jangan masukkan API Key ke frontend, repository publik, atau chat. Jangan gunaka
 
 ## Catatan whitelist
 Cloudflare Workers Free tidak menjamin IP outbound statis khusus untuk whitelist UniPlay. Jangan mendaftarkan IP tebakan atau IP Cloudflare umum. Supplier API tetap nonaktif sampai tersedia jalur egress yang disetujui UniPlay.
+Kyncxs Store - Cloud deployment setup
