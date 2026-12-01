@@ -8,7 +8,7 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "kyncxs-store-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = database_id = "5b252b73-2be7-4de3-a8a4-5c51880f22c9"
 [vars]
 APP_NAME = "Kyncxs Store"
 APP_ENV = "development"
